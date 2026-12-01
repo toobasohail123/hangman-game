@@ -1,17 +1,68 @@
-# hangman_game
 
-A new Flutter project.
+# 🎮 Hangman Game
 
-## Getting Started
+A fun and interactive word-guessing game developed using **Flutter and Dart**.
 
-This project is a starting point for a Flutter application.
+## 📌 About the Project
 
-A few resources to get you started if this is your first Flutter project:
+Hangman is a classic word-guessing game where players try to guess a hidden word by selecting letters. Players have a limited number of incorrect attempts to find the correct word.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## ✨ Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 🔤 Interactive alphabet buttons (A–Z)
+- 🎯 Hidden word guessing
+- ❌ Wrong attempts counter
+- 🎉 Win message
+- 😢 Game Over message
+- 🔄 Play Again option
+- 📱 Simple and user-friendly interface
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Visual Studio Code
+
+## 🚀 How to Run the Project
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/toobasohail123/hangman-game.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd hangman-game
+   ```
+
+3. Get dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the game:
+
+   ```bash
+   flutter run -d chrome
+   ```
+
+## 🎓 Learning Outcomes
+
+- Understanding Flutter StatefulWidget
+- Managing application state
+- Implementing game logic
+- Handling button interactions
+- Building interactive user interfaces
+
+## 👩‍💻 Developer
+
+**Tooba Sohail**
+
+GitHub: [toobasohail123](https://github.com/toobasohail123)
+
+---
+
+⭐ If you like this project, feel free to star the repository!
